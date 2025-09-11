@@ -150,7 +150,7 @@ function App() {
             <div
               className={`links flex ${
                 isMobile || isTablet
-                  ? `flex-col absolute top-[60px] left-0 w-full bg-black ${
+                  ? `flex-col absolute top-[60px] left-0 w-full ${
                       isNavOpen ? "block" : "hidden"
                     } p-4`
                   : "flex-row"
