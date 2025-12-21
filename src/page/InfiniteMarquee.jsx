@@ -1,6 +1,5 @@
 import React, { useRef, useEffect } from 'react';
 import { gsap } from 'gsap';
-
 const InfiniteMarquee = () => {
   const marqueeRef = useRef(null);
 
@@ -37,44 +36,43 @@ const InfiniteMarquee = () => {
     };
   }, []);
 
-  const techLogos = [
-    "react",
-    "tailwindcss",
-    "greensock",
-    "nodejs",
-    "mongodb",
-    "expressjs",
-    "javascript",
-    "github",
-    "vercel",
-    "netlify"
+  const mernStack = [
+    { name: "MongoDB", url: "https://cdn.worldvectorlogo.com/logos/mongodb-icon-1.svg" },
+    { name: "Express", url: "https://cdn.worldvectorlogo.com/logos/express-109.svg" },
+    { name: "React", url: "https://cdn.worldvectorlogo.com/logos/react-2.svg" },
+    { name: "Node.js", url: "https://cdn.worldvectorlogo.com/logos/nodejs-icon.svg" },
+    { name: "JavaScript", url: "https://cdn.worldvectorlogo.com/logos/javascript-1.svg" },
+    { name: "GitHub", url: "https://cdn.worldvectorlogo.com/logos/github-icon.svg" },
+    { name: "Vercel", url: "https://cdn.worldvectorlogo.com/logos/vercel.svg" },
+    { name: "Netlify", url: "https://cdn.worldvectorlogo.com/logos/netlify.svg" },
+    { name: "Tailwind CSS", url: "https://cdn.worldvectorlogo.com/logos/tailwind-css-2.svg" },
+    { name: "GSAP", url: "https://cdn.worldvectorlogo.com/logos/gsap-greensock.svg" }
   ];
 
-  const logoUrls = techLogos.map(tech => 
-    `https://logo.clearbit.com/${tech}.com?size=100`
-  );
-
   return (
-    <div className="bg-gray-800/50 border-y border-white/10 py-8">
-      <div className="max-w-7xl mx-auto">
-        <h3 className="text-center text-xl font-semibold text-gray-300 mb-6">
-          Trusted by Leading Technologies
+    <div className="bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 border-y border-white/10 py-12">
+      <div className="max-w-7xl mx-auto px-4">
+        <h3 className="text-center text-2xl md:text-3xl font-bold text-white mb-2">
+          Trusted by MERN Stack Developer
         </h3>
+        <p className="text-center text-gray-400 mb-8">
+          Powering modern web experiences with industry-leading technologies
+        </p>
         
         <div
           ref={marqueeRef}
           className="overflow-hidden relative"
         >
-          <div className="marquee-content flex space-x-8">
-            {[...logoUrls, ...logoUrls].map((logo, index) => (
+          <div className="marquee-content flex space-x-10">
+            {[...mernStack, ...mernStack].map((tech, index) => (
               <div
                 key={index}
-                className="flex-shrink-0 w-16 h-16 md:w-20 md:h-20 bg-white/5 rounded-lg p-3 backdrop-blur-sm border border-white/10"
+                className="flex-shrink-0 w-20 h-20 md:w-24 md:h-24 bg-white/5 rounded-xl p-4 backdrop-blur-sm border border-white/10 hover:bg-white/10 hover:scale-105 transition-all duration-300 cursor-pointer"
               >
                 <img
-                  src={logo}
-                  alt={`Tech logo ${index + 1}`}
-                  className="w-full h-full object-contain opacity-80 hover:opacity-100 transition-opacity duration-300"
+                  src={tech.url}
+                  alt={`${tech.name} logo`}
+                  className="w-full h-full object-contain opacity-90 hover:opacity-100 transition-opacity duration-300"
                   loading="lazy"
                 />
               </div>

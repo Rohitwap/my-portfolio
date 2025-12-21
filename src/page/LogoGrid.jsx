@@ -1,47 +1,48 @@
 import React, { useState } from 'react';
 import AnimatedLogo from './AnimatedLogo';
-
+import logo1 from "../assets/react.jpg"
 const LogoGrid = () => {
   const [animationCompleted, setAnimationCompleted] = useState(false);
 
+  // Replace online Clearbit URLs with local/public image URLs
   const logos = [
     {
-      src: "https://logo.clearbit.com/reactjs.org?size=200",
+      src: logo1,
       alt: "React",
       delay: 0.2
     },
     {
-      src: "https://logo.clearbit.com/tailwindcss.com?size=200",
+      src: logo1,
       alt: "Tailwind CSS",
       delay: 0.4
     },
     {
-      src: "https://logo.clearbit.com/greensock.com?size=200",
+      src: logo1,
       alt: "GSAP",
       delay: 0.6
     },
     {
-      src: "https://logo.clearbit.com/nodejs.org?size=200",
+      src: logo1,
       alt: "Node.js",
       delay: 0.8
     },
     {
-      src: "https://logo.clearbit.com/mongodb.com?size=200",
+      src: logo1,
       alt: "MongoDB",
       delay: 1.0
     },
     {
-      src: "https://logo.clearbit.com/expressjs.com?size=200",
+      src: logo1,
       alt: "Express.js",
       delay: 1.2
     },
     {
-      src: "https://logo.clearbit.com/javascript.com?size=200",
+      src: logo1,
       alt: "JavaScript",
       delay: 1.4
     },
     {
-      src: "https://logo.clearbit.com/github.com?size=200",
+      src: logo1,
       alt: "GitHub",
       delay: 1.6
     }
